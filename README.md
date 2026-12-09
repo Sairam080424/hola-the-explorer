@@ -16,6 +16,10 @@ Three simulated holonomic robots work together to move the purple Gamma payload 
 
 This is a MuJoCo simulation. It uses custom ROS 2 nodes rather than Nav2 or SLAM. The simulation recording is evidence of a delivery in one run; it does not establish first-attempt docking reliability or hardware performance.
 
+## Simulation demo
+
+[Watch the Task 3B multi-robot coordination demo on YouTube](https://youtu.be/HsN22bK2dSw). For Team 4722 review only.
+
 ## Build and run
 
 From the repository root on a machine with ROS 2 Humble and the project’s simulation dependencies installed:
